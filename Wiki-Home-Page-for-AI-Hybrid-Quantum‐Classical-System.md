@@ -31,6 +31,6 @@ We welcome contributions from the community. Please see our [Contribution Guidel
 
 Contact
 For more information or to get involved, please contact jrbiltmore@icloud.com.
-I apologize for the roughness of all this. I've haven't been allowed to communicate with anyone about programming outside of the confines of my captivity since 1999. If you hate me, don't ever feel bad about it. Everyone has always hated me. 
+
 
 
